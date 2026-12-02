@@ -1,1 +1,3 @@
 loading...
+Pls this is the demo of Yamoransa Model Lab 14  club register. Pls do not alter any figures without authorization.
+Thank you for your cooperation
